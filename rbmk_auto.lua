@@ -1,6 +1,6 @@
 -- rbmk_auto.lua
 -- Мониторинг и автоматика РБМК (Hbm's Nuclear Tech Mod) через OpenComputers
--- Установка: wget "https://raw.githubusercontent.com/ВАШ_НИК/rbmk-oc-monitor/main/rbmk_auto.lua" "/rbmk_auto.lua" -f
+-- Установка: wget "https://raw.githubusercontent.com/romashkaps3105-gif/rbmk-oc-monitor/main/rbmk_auto.lua" "/rbmk_auto.lua" -f
 -- Запуск:    rbmk_auto
 
 local component = require("component")
