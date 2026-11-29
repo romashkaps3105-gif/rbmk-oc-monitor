@@ -15,7 +15,7 @@
 На компьютере OpenComputers (нужна интернет-карта):
 
 ```
-wget "https://raw.githubusercontent.com/romashkaps3105-gif.github.io/rbmk-oc-monitor/main/rbmk_auto.lua" "/rbmk_auto.lua" -f
+wget "https://raw.githubusercontent.com/romashkaps3105-gif/rbmk-oc-monitor/main/rbmk_auto.lua" "/rbmk_auto.lua" -f
 rbmk_auto
 ```
 
